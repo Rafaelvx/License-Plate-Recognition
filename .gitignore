@@ -1,0 +1,12 @@
+venv_localizador/
+__pycache__/
+*.log
+instalacao_log.txt
+diagnostico.txt
+erro_inicial.txt
+configuracao.json
+historico.jsonl
+placas_compartilhado*.json
+*.jpg
+*.jpeg
+*.png
