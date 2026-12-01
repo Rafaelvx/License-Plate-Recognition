@@ -99,7 +99,7 @@ A placa de um veículo é dado pessoal em muitos países (no Brasil, sob a LGPD)
 
 ## Licença
 
-Escolha uma licença (por exemplo, MIT) e informe aqui antes de tornar o repositório público.
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
 
 ---
 
@@ -198,4 +198,4 @@ License plates are personal data in many jurisdictions (for example under Brazil
 
 ## License
 
-Add a license of your choice here (for example MIT) before making the repository public.
+Distributed under the MIT License. See the [LICENSE](LICENSE) file.
